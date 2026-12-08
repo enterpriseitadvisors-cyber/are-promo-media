@@ -1,2 +1,2 @@
 # are-promo-media
-Public promotional media for Simplora and Enterprise IT Advisors.
+Public promotional media and commercial site for Simplora (static, generated; no cookies, no trackers).
